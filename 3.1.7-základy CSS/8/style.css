@@ -1,0 +1,55 @@
+html {
+    font-size: 12pt;
+    font-family: "Bitcount Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.demo-wrap {
+    padding: 16px;
+}
+
+h2, div {
+    background: red;
+}
+
+a, button, span, strong {
+    background: lightblue;
+}
+
+.d1, .s1 {
+    display: inline-block;
+    border: 2px solid black;
+    margin: 12px;
+    padding: 10px;
+    background: pink;
+    width: 180px;
+    height: 80px;
+    margin-top: 80px;
+}
+.radius-box {
+    background: steelblue;
+    width: 200px;
+    height: 200px;
+    color: aliceblue;
+    display:  grid;
+    place-items: center;
+    border-radius: 100px;
+}
+.left {
+    text-align: left;
+}
+.center {
+    text-align: center;
+    }
